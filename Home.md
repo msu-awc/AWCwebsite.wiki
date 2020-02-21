@@ -1,1 +1,1 @@
-Welcome to the AWCwebsite wiki!
+Welcome to the AWC Website wiki!
